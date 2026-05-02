@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans-3.1.xsd
+           http://www.springframework.org/schema/context
+           http://www.springframework.org/schema/context/spring-context-3.1.xsd">
+ <!-- Create a bean for Employees class -->
+ <bean id="emp1Bean" class="DemoOnSpring.DemoOnSpringS53.Employees">
+ <property name="empId" value="1" />
+ <property name="empName" value="Venkat" />
+ <property name="empSalary" value="9999.95"/>
+ <property name="empActive" value="true" />
+ <property name="empList">
+ <list>
+ <value> Java</value>
+ <value> Hibernate</value>
+ <value>Spring</value>
+ </list>
+ </property>
+ </bean>
+</beans>
